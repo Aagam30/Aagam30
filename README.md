@@ -66,6 +66,13 @@ I build data pipelines and analytical systems using Microsoft Fabric, Azure, Pyt
 - Databricks Fundamentals Accreditation
 - NPTEL Java Gold + Elite · 97% · Top 2% of 26,183 learners
 
+### Additional training and practical simulations
+
+- AWS Training & Certification · Data Engineering on AWS — Foundations; Generative AI with Diffusion Models
+- IBM SkillsBuild · SQL and Relational Databases 101; [Data Fundamentals](https://www.credly.com/badges/ff887b71-24a6-41da-b147-578ec6d53ccd)
+- Deloitte via Forage · Data Analytics; GenAI Powered Data Analytics job simulations
+- NPTEL · Problem Solving Through Programming in C
+
 **B.Tech Computer Science Engineering** · Arya College of Engineering & IT, Jaipur · 2023–2027 · CGPA 8.1/10
 
 **HackAryaVerse Hackathon** · 2nd place
