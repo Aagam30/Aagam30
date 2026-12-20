@@ -75,7 +75,6 @@ I build data pipelines and analytical systems using Microsoft Fabric, Azure, Pyt
 
 **B.Tech Computer Science Engineering** · Arya College of Engineering & IT, Jaipur · 2023–2027 · CGPA 8.1/10
 
-**HackAryaVerse Hackathon** · 2nd place
 
 ---
 
