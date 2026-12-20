@@ -1,87 +1,79 @@
 <div align="center">
-  <img width="100%" alt="Aagam Jain — Data Engineering and Cloud Automation" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080B09,55:101A13,100:29401F&amp;height=215&amp;section=header&amp;text=Aagam%20Jain&amp;fontSize=62&amp;fontColor=E8FBE6&amp;fontAlignY=39&amp;desc=Data%20Engineering%20%2B%20Cloud%20Automation&amp;descSize=19&amp;descColor=B9F563&amp;descAlignY=63&amp;animation=fadeIn">
 
-  <img alt="Turning raw data into reliable pipelines. Connecting enterprise systems. Automating workflows." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;pause=1200&amp;duration=2600&amp;color=B9F563&amp;background=101A13&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=46&amp;repeat=false&amp;lines=Turn+raw+data+into+reliable+pipelines;Connect+enterprise+systems;Automate+business+workflows">
+<a href="https://aagamportfolio.vercel.app/#data-city">
+  <img src="data-city.gif" width="100%" alt="Aagam Jain — animated 3D Data City, Data Engineering and Cloud" />
+</a>
 
-  <p><strong>Microsoft-certified CS undergraduate · Class of 2027 · Rajasthan, India</strong></p>
+# Aagam Jain
 
-  <a href="https://aagamportfolio.vercel.app/"><img alt="Visit portfolio" src="https://img.shields.io/badge/Portfolio-161E13?style=for-the-badge&amp;logo=vercel&amp;logoColor=B9F563"></a>
-  <a href="https://aagamportfolio.vercel.app/Aagam-Jain-Resume.pdf"><img alt="Download résumé PDF" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-263629?style=for-the-badge"></a>
-  <a href="https://linkedin.com/in/aagamjain18"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:aagam8216@gmail.com"><img alt="Email Aagam Jain" src="https://img.shields.io/badge/Email-263629?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+**Data Engineering · Analytics Engineering · AI Observability**
+
+Microsoft-certified Computer Science undergraduate · Class of 2027 · India
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-C6FC64?style=for-the-badge&logo=vercel&logoColor=11170C)](https://aagamportfolio.vercel.app/)
+[![Resume](https://img.shields.io/badge/RESUME-162415?style=for-the-badge)](https://aagamportfolio.vercel.app/Aagam-Jain-Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge)](https://linkedin.com/in/aagamjain18)
+[![Email](https://img.shields.io/badge/EMAIL-162415?style=for-the-badge)](mailto:aagam8216@gmail.com)
+
 </div>
 
-<br>
+I build data pipelines and analytical systems using Microsoft Fabric, Azure, Python and SQL. My current projects focus on reliable processing, traceability, replay and business decision-making.
 
-## What I've built
+## Featured engineering projects
 
-I build **Python and SQL pipelines** and use **Azure, Microsoft Fabric, and Power Platform** to move data between systems and make it ready for reporting.
-
-| **100K+** retail records | **300+** contract records | **5+** approval and routing processes |
-| :---: | :---: | :---: |
-| Processed with cloud ETL | Centralized across enterprise systems | Supported by Power Automate workflows |
-
-## Selected projects
-
-| Project | Engineering work | Explore |
+| Project | Problem solved | Demonstrated results |
 | --- | --- | --- |
-| **Contract Lifecycle Management** | Integrated contract data and documents, automated approvals, and built Power BI reporting. | [Interactive walkthrough and case study](https://aagamportfolio.vercel.app/#work) |
-| **FabricOps Sentinel** | Data observability project with synthetic datasets and a pipeline registry. Ingestion, quality monitoring, and incident handling are planned. | [Repository](https://github.com/Aagam30/FabricOpsSentinel) |
-| **Health AI** | Educational Python application with a Random Forest classifier, ranked disease predictions, and assessment history in SQLite. | [Repository](https://github.com/Aagam30/Health_AI) |
-| **Global Supply Chain Analytics** | Prepared supply chain data and analyzed operational KPIs. | [Repository](https://github.com/Aagam30/Global-SupplyChain-Analytics) |
-| **Personal Portfolio** | Built a responsive Next.js site with demo availability monitoring and automated browser checks after deployment. | [Live site](https://aagamportfolio.vercel.app/) · [Source](https://github.com/Aagam30/aagam_portfolio) |
+| [**AI BlackBox**](https://github.com/Aagam30/AI-BlackBox) | Trace AI usage and estimated costs through Kafka, Fabric Eventstream, PySpark and Delta Lake. | **29,394** deliveries reconciled into **14,697** unique calls. |
+| [**RecallGraph**](https://github.com/Aagam30/RecallGraph) | Trace food recall notices through warehouses, shipment evidence and affected orders. | **10,008** synthetic orders, **1,954** affected orders, zero extra updates on replay. |
+| [**Retail Growth & Promotion Intelligence**](https://github.com/Aagam30/retail-growth-promotion-intelligence) | Analyze promotion lift, category effects and post-promotion offsets with DuckDB, Power BI and local GenAI. | **1.46M** transaction lines reconciled, **20** promotion events analyzed. |
+| [**ContractHub**](https://github.com/Aagam30/contracthub-clm) | Coordinate contract intake, document review and e-signature tracking using Power Platform. | Dataverse, SharePoint, Power Automate and DocuSign workflow. |
+| [**Global Supply Chain Analytics**](https://github.com/Aagam30/Global-SupplyChain-Analytics) | Prepare operational data and analyze supply chain KPIs with Python, SQL and Power BI. | ETL, analytical queries, KPI reports and dashboard assets. |
 
-<details>
-<summary><strong>Planned project · Azure Lakehouse &amp; Automated Data Quality Platform</strong></summary>
+<a href="https://github.com/Aagam30/RecallGraph">
+  <img src="https://raw.githubusercontent.com/Aagam30/RecallGraph/main/docs/recallgraph-dashboard.png" alt="RecallGraph impact dashboard" width="100%" />
+</a>
 
-The design uses Azure Data Factory, Azure Data Lake Storage, Databricks, PySpark, and Delta Lake. The planned scope includes Bronze, Silver, and Gold layers, incremental processing, data quality checks, dimensional models, and automated tests.
+[Explore RecallGraph's architecture and verified Fabric results →](https://github.com/Aagam30/RecallGraph)
 
-</details>
+## Experience
 
-## Internship experience
+**IFI Tech Solutions Ltd. · Data Intern** — May–June 2026
 
-**IFI Tech Solutions Ltd. · Data Intern**  
-May–June 2026 · Noida, India
-
-- Connected Azure SQL Database, Dataverse, and SharePoint to centralize 300+ contract records and their metadata.
-- Built Power Automate workflows that synchronized records and documents and supported 5+ approval and routing processes.
+- Integrated Azure SQL Database, Dataverse and SharePoint to centralize 300+ contract records.
+- Built Power Automate workflows supporting 5+ routing and approval processes.
 - Developed Power BI dashboards for operational KPIs and contract performance.
 
-**Edunet Foundation · AI Azure Intern**  
-June–July 2025 · Remote
+**Edunet Foundation · AI Azure Intern** — June–July 2025
 
 - Built Python and SQL ETL pipelines on Azure to process 100K+ retail records into Azure SQL Database.
-- Cleaned and transformed source data and modeled it for reporting.
-- Developed 4+ Power BI dashboards for business KPIs and trends.
+- Transformed data for analytical models and developed 4+ Power BI dashboards.
 
-## Technical skills
+## Engineering toolkit
 
-| Area | Tools and concepts |
+| Area | Technology |
 | --- | --- |
-| **Programming** | Python, SQL, Java |
-| **Data engineering** | ETL/ELT, data modeling, warehousing, data quality, PySpark, Apache Spark, Delta Lake |
-| **Cloud and databases** | Microsoft Azure, Microsoft Fabric, Azure Data Factory, Databricks, Azure SQL Database, MySQL |
-| **Analytics** | Power BI, DAX, Power Query, Pandas, NumPy |
-| **Workflow automation** | Power Apps, Power Automate, Power Pages, Dataverse, SharePoint |
-| **Development** | Git, GitHub, VS Code |
+| Data platforms | Microsoft Fabric, Azure Data Factory, OneLake, Databricks |
+| Processing & streaming | Python, SQL, PySpark, Apache Spark, Kafka, Delta Lake |
+| Databases & analytics | Azure SQL, MySQL, DuckDB, Power BI, DAX, Power Query |
+| Enterprise automation | Power Apps, Power Automate, Power Pages, Dataverse, SharePoint |
+| Development | Java, Git, GitHub, Next.js, TypeScript |
 
 ## Certifications and education
 
-- **Microsoft Fabric Data Engineer Associate** · DP-700
-- **Microsoft SQL AI Developer Associate** · DP-800
-- **Microsoft Azure Data Fundamentals** · DP-900
-- **Databricks Fundamentals Accreditation**
-- **NPTEL Java Gold + Elite** · 97% · Top 2% of 26,183 learners
+- Microsoft Certified Fabric Data Engineer Associate (DP-700)
+- Microsoft Certified SQL AI Developer Associate (DP-800)
+- Microsoft Certified Azure Data Fundamentals (DP-900)
+- Databricks Fundamentals Accreditation
+- NPTEL Java Gold + Elite · 97% · Top 2% of 26,183 learners
 
-**B.Tech in Computer Science Engineering**  
-Arya College of Engineering & IT, Jaipur · 2023–2027 · CGPA **8.1/10**
+**B.Tech Computer Science Engineering** · Arya College of Engineering & IT, Jaipur · 2023–2027 · CGPA 8.1/10
 
 **HackAryaVerse Hackathon** · 2nd place
 
-<br>
+---
 
 <div align="center">
-  <a href="https://aagamportfolio.vercel.app/">
-    <img width="100%" alt="Explore Aagam Jain's portfolio" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080B09,55:101A13,100:29401F&amp;height=110&amp;section=footer&amp;text=Explore%20the%20portfolio&amp;fontSize=26&amp;fontColor=B9F563&amp;fontAlignY=73&amp;animation=scaleIn">
-  </a>
+
+[Explore the interactive portfolio](https://aagamportfolio.vercel.app/) · [View résumé](https://aagamportfolio.vercel.app/Aagam-Jain-Resume.pdf) · [Connect on LinkedIn](https://linkedin.com/in/aagamjain18)
+
 </div>
