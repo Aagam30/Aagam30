@@ -8,7 +8,7 @@
 
 **Data Engineering · Analytics Engineering · AI Observability**
 
-Microsoft-certified Computer Science undergraduate · Class of 2027 · India
+ Computer Science undergraduate · India
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-C6FC64?style=for-the-badge&logo=vercel&logoColor=11170C)](https://aagamportfolio.vercel.app/)
 [![Resume](https://img.shields.io/badge/RESUME-162415?style=for-the-badge)](https://aagamportfolio.vercel.app/Aagam-Jain-Resume.pdf)
